@@ -2,7 +2,7 @@ Welcome to the UplayStartupMinimize wiki!
 
 These scripts basically help you to launch Uplay on startup and minimize it to system tray after 30 seconds(changeable):
 
-1. Make sure "Minimize Uplay to system tray when the application window is closed" is checked in Uplay's settings.
+1. Make sure "Minimize Uplay to system tray when the application window is closed" is enabled in Uplay's settings.
 
 2. Copy the 3 files in this directory to Uplay installation directory(default is "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher\")
 
