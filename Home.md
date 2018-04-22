@@ -6,7 +6,7 @@ These scripts basically help you to launch Uplay on startup and minimize it to s
    
    a. "Minimize Uplay to system tray when the application window is closed" should be kept enabled in Uplay's settings.
    
-   b. "Launch Uplay when Windows starts" should be kept disabled as we prefer to use the older method[*].
+   b. "Launch Uplay when Windows starts" should be kept disabled as we prefer to use the manual method[*].
    
    c. Ensure you can [view file extensions in Windows](http://www.thewindowsclub.com/show-file-extensions-in-windows)
 
