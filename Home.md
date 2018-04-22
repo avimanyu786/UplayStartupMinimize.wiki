@@ -6,7 +6,7 @@ These scripts basically help you to launch Uplay on startup and minimize it to s
    
    a. "Minimize Uplay to system tray when the application window is closed" should be kept enabled in Uplay's settings.
    
-   b. "Launch Uplay when Windows starts" should be kept disabled as we prefer to use the manual method[*].
+   b. "Launch Uplay when Windows starts" should be kept disabled as we prefer to use the manual method. [*]
    
    c. Ensure you can [view file extensions in Windows](http://www.thewindowsclub.com/show-file-extensions-in-windows)
 
@@ -28,5 +28,5 @@ This method works only if Uplay is on display as a foreground running applicatio
 
 In cases when Uplay updates itself after starting up, requiring more time, make sure it doesn't get closed as "ALT+F4" in "UplayToSystemTray.vbs" would still get invoked which would make Uplay exit itself out. To avoid this, just minimize it manually to the taskbar while it updates.
 
-[*]Waiting via MinimizeSysTrayWait.bat separately, as using these lines on the original script no longer works after Uplay got updated with its own startup option: "Launch Uplay when Windows starts" (does not seem to work and still need to keep it unchecked and use the manual way).
+[*] Waiting via MinimizeSysTrayWait.bat separately, as using these lines on the original script no longer works after Uplay got updated with its own startup option: "Launch Uplay when Windows starts" (does not seem to work and still need to keep it unchecked and use the manual way).
 
