@@ -1,13 +1,14 @@
-# UplayStartupMinimize
+# Welcome to UplayStartupMinimize Wiki!
 
+This little tool helps you launch Ubisoft game client Uplay on startup and minimize it to system tray(similar to Steam and Origin) as soon as it auto-logins and initializes via Ubisoft servers.
 
-To launch Ubisoft game client Uplay on startup and minimize it to system tray(similar to Steam and Origin) by setting time delays.
+We assume you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
 
-This installer assumes you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
+VBS versions available here in the **<> Code** section
 
-VBS version available at: https://github.com/avimanyu786/UplayStartupMinimize
+This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes.
 
-This script basically helps you to launch Uplay on startup and minimize it to system tray after 30 seconds(changeable):
+   *In case you have v1.1.2 installed, please uninstall it before proceeding with the v2.0 installation.
 
    1. Make sure of the following settings:
 
@@ -19,11 +20,8 @@ This script basically helps you to launch Uplay on startup and minimize it to sy
 
 P.S:
 
-This method works only if Uplay is on display as a foreground running application after startup. To change the time to take for minimizing it, you can edit the "USM.vbs" file available at https://github.com/avimanyu786/UplayStartupMinimize where time is set in milliseconds and use it instead. Choose a suitable duration which Uplay takes to auto-login, initialize and finally bring up the client window.
+This method works only if Uplay is on display as a foreground running application after Windows startup. If on another window, you simply need to click on it so that it hides itself to the system tray. 
 
-In cases when Uplay updates itself after starting up, requiring more time, make sure it doesn't get closed as "Alt+F4" would still get invoked which would make Uplay exit itself out. To avoid this, just minimize it manually to the taskbar while it updates. Also keep in mind the "Alt+TAB" invocation for such cases.
-
-
-Created and tested this myself. Quite happy with using it until this feature is officially supported by Uplay. 
+Created and tested this myself. Delighted with using it until this feature is officially supported by Uplay. 
 
 ~avimanyu786(Avimanyu Bandyopadhyay)
