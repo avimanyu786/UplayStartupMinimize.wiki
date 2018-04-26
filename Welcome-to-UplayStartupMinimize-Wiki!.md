@@ -2,7 +2,7 @@ This little tool helps you launch Ubisoft game client Uplay on startup and minim
 
 We assume you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
 
-VBS versions available here in the **<> Code** section
+VBS versions available here in the [<> Code](https://github.com/avimanyu786/UplayStartupMinimize) section
 
 This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes.
 
