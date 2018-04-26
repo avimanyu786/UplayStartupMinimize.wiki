@@ -1,5 +1,3 @@
-# Welcome to UplayStartupMinimize Wiki!
-
 This little tool helps you launch Ubisoft game client Uplay on startup and minimize it to system tray(similar to Steam and Origin) as soon as it auto-logins and initializes via Ubisoft servers.
 
 We assume you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
