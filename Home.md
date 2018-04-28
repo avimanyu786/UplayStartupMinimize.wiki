@@ -6,8 +6,6 @@ We assume you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft G
 
 VBS versions available here in the [<> Code](https://github.com/avimanyu786/UplayStartupMinimize) section
 
-This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes.
-
    *In case you have v1.1.2 installed, please uninstall it before proceeding with the v2.0 installation.
 
    1. Make sure of the following settings:
