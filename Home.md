@@ -41,6 +41,4 @@ P.S:
 This method works only if Uplay is on display as a foreground running application after Windows startup. If on another window, you simply need to click on it so that it hides itself to the system tray. 
 
 
-Created and tested this myself. Delighted with using it until this feature is officially supported by Uplay. 
-
-~avimanyu786(Avimanyu Bandyopadhyay)
+UplayStartupMinimize is free software and is completely the work of Avimanyu Bandyopadhyay <avimanyu786@gmail.com>.
