@@ -14,7 +14,7 @@ All Releases: https://github.com/avimanyu786/UplayStartupMinimize/releases
 
 Source code available at: https://github.com/avimanyu786/UplayStartupMinimize
 
-This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes. USM will always terminate itself once its done its work on startup and is not required to be kept running as a background process.
+This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes. USM has an auto-update feature. It will always terminate itself once its done its work on startup and is not required to be kept running as a background process.
 
    *In case you have an earlier version installed, please uninstall it before proceeding with the v2.1.1 installation.
 
