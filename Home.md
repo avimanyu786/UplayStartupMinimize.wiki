@@ -16,7 +16,7 @@ Source code available at: https://github.com/avimanyu786/UplayStartupMinimize
 
 This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes. v3.0 is based on a workaround suggested at: https://bit.ly/2LJUvCK and is the final version of UplayStartupMinimize. It will always terminate itself once its done its work on startup and is not required to be kept running as a background process.
 
-   *In case you have an earlier version installed, please uninstall it before proceeding with the v2.1.1 installation.
+   *In case you have an earlier version installed, please uninstall it before proceeding with the installation.
 
    1. Make sure of the following settings:
 
