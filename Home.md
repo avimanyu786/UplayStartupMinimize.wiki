@@ -26,4 +26,8 @@ This script basically helps you to launch Uplay on startup and minimize it to sy
 
    2. Now proceed and restart your PC after installation to see it work.
 
+The software that was used to create the USM Installer is called "Inno Setup Compiler" which is also Open Source on GitHub that adds USM to Windows' user startup via:
+
+Name: "{userstartup}\UplayStartupMinimize"; Filename: "{app}\USM.vbs"; WorkingDir: "{app}"
+
 UplayStartupMinimize is free software and is completely the work of Avimanyu Bandyopadhyay <avimanyu786@gmail.com>.
