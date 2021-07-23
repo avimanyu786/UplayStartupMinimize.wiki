@@ -6,9 +6,9 @@ To launch Ubisoft game client Uplay on startup and minimize it to system tray(si
 
 This program assumes you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
 
-Latest Installer: [Download](https://github.com/avimanyu786/UplayStartupMinimize/releases/download/v3.0/UplayStartupMinimize_v3.0_Final_Installer.exe)
+Latest Installer: [Download](https://github.com/avimanyu786/UplayStartupMinimize/releases/download/v2.1.2/UplayStartupMinimize_v2.1.2_Installer.exe)
 
-Latest Standalone Release: https://github.com/avimanyu786/UplayStartupMinimize/releases/latest
+Latest Standalone Release: https://github.com/avimanyu786/UplayStartupMinimize/releases/tag/latest
 
 All Releases: https://github.com/avimanyu786/UplayStartupMinimize/releases
 
