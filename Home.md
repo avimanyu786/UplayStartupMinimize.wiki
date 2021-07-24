@@ -2,11 +2,11 @@
 
 ## [UplayStartupMinimize (USM)](https://avimanyu786.github.io/UplayStartupMinimize/)
 
-To launch Ubisoft game client Uplay on startup and minimize it to system tray(similar to Steam and Origin) as soon as it auto-logins and initializes via Ubisoft servers.
+To launch Ubisoft game client Ubisoft Connect(formerly Uplay) on startup and minimize it to system tray(similar to Steam and Origin) as soon as it auto-updates and initializes via Ubisoft servers.
 
-This program assumes you have Uplay installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
+This program assumes you have Ubisoft Connect installed at: "C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher"
 
-Latest Installer: [Download](https://github.com/avimanyu786/UplayStartupMinimize/releases/download/v2.1.2/UplayStartupMinimize_v2.1.2_Installer.exe)
+Latest Installer: [Download](https://github.com/avimanyu786/UplayStartupMinimize/releases/download/v2.1.3/UplayStartupMinimize_v2.1.3_Installer.exe)
 
 Latest Standalone Release: https://github.com/avimanyu786/UplayStartupMinimize/releases/tag/latest
 
@@ -14,15 +14,15 @@ All Releases: https://github.com/avimanyu786/UplayStartupMinimize/releases
 
 Source code available at: https://github.com/avimanyu786/UplayStartupMinimize
 
-This script basically helps you to launch Uplay on startup and minimize it to system tray as soon as it auto-logins and initializes. USM has an auto-update feature. It will always terminate itself once it has done its work on startup and is not required to be kept running as a background process.
+This script basically helps you to launch Ubisoft Connect on startup and minimize it to system tray as soon as it auto-updates and initializes. USM has an auto-update feature that fetches its most recent version whenever Ubisoft Connect receives an update. It will always terminate itself once it has done its work on startup and is not required to be kept running as a background process.
 
    *In case you have an earlier version installed, please uninstall it before proceeding with the installation.
 
    1. Make sure of the following settings:
 
-    a. "Minimize Uplay to system tray when the application window is closed" should be kept enabled in Uplay's settings.
+    a. "Minimize Ubisoft Connect to system tray when the application window is closed" should be kept enabled in Uplay's settings.
 
-    b. "Launch Uplay when Windows starts" should be kept disabled as we prefer to use this installer for the same instead.
+    b. "Launch Ubisoft Connect when Windows starts" should be kept enabled.
 
    2. Now proceed and restart your PC after installation to see it work.
 
